@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.borean-dev/certlint",
+  "title": "CertLint",
+  "description": "Audit X.509 TLS certificates, CSRs, chains, and PEM keys in CI for SHA-1, expiry, and weak keys.",
+  "websiteUrl": "https://certlint.borean.dev",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/borean-dev/certlint",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/borean-dev/certlint/releases/download/v1.0.0/certlint-1.0.0.mcpb",
+      "fileSha256": "3ca2ffda4f2f97cd6c6851e3834dc224ae2c0a0cf71ce471bfe0034f470d26cc",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
